@@ -57,4 +57,10 @@ dependencies {
     androidTestImplementation(libs.androidx.compose.ui.test.junit4)
     debugImplementation(libs.androidx.compose.ui.tooling)
     debugImplementation(libs.androidx.compose.ui.test.manifest)
+
+    // Library utama Maps untuk Compose
+    implementation("com.google.maps.android:maps-compose:4.3.3")
+
+    // SDK Google Maps dasar
+    implementation("com.google.android.gms:play-services-maps:18.2.0")
 }
